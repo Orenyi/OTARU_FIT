@@ -21,7 +21,7 @@ const Hero = () => {
 
         {/* Content */}
         <div
-          className="mt-16 px-4 md:px-6 lg:px-6 xl:px-10 max-w-[85rem] mx-auto text-center relative z-10 bg-transparent 
+          className="mt-10 md:mt-16 px-4 md:px-6 lg:px-6 xl:px-10 max-w-[85rem] mx-auto text-center relative z-10 bg-transparent 
                         flex flex-col h-full items-center justify-center"
         >
           <h1
